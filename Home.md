@@ -1,6 +1,11 @@
 Welcome to the G4SE-Compass wiki!
 
-Requirements:
+NOTES:
 
-* xxx
-* Mail Patricia 19.4. "lyr und pitem File im Geodatenkompass als Teil des Downloadlinks?"
+Table markdown test:
+
+| id | name        | gender | state | age |
+|----|-------------|--------|-------|-----|
+| 1  | John Kenedy | male   | NY    | 32  |
+| 2  | Meresa Oslo | female | HI    | 26  |
+| 3  | Mike Lanes  | male   | FL    | 25  |
