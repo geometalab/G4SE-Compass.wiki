@@ -1,11 +1,22 @@
-Welcome to the G4SE-Compass wiki!
+# Notes
 
-NOTES:
+Components:
+* Database (Server)
+* Search Webservice (Server)
+* Search API
+* File Share (wordlists en-de, fr-de)
+* Metadata Harvesting (API)
+* Search GUI HSR
+* Metadata Admin GUI HSR
 
-Table markdown test:
+Actions DL:
+* Django / Docker...
+* Schema 
+* DB and Server
+* OAI-PMH XML template
+* OAI-PMH Client with Harvesting Script 
+* Evaluate metadata protocoll << NOW
+* Request metadata records (from PM)
+* Search API (without multilingual search)
+* ...
 
-| id | name        | gender | state | age |
-|----|-------------|--------|-------|-----|
-| 1  | John Kenedy | male   | NY    | 32  |
-| 2  | Meresa Oslo | female | HI    | 26  |
-| 3  | Mike Lanes  | male   | FL    | 25  |
