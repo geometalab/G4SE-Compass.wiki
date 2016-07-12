@@ -1,4 +1,4 @@
-# Notes
+## Notes
 
 People
 * DL: until 22. July, then 22. August until 2. September (2 weeks).
