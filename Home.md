@@ -1,10 +1,8 @@
-## Notes
-
-People
+### People
 * DL: until 22. July, then 22. August until 2. September (2 weeks).
 * GeoVITE: beginning 15. August...
 
-SW Components:
+### SW Components:
 * Database (Server)
 * Search Webservice (Server)
 * Search API
@@ -13,7 +11,7 @@ SW Components:
 * Search GUI HSR
 * Metadata Admin GUI HSR
 
-Actions (DL):
+### Actions (DL):
 * Django / Docker...
 * Schema 
 * DB and Server
@@ -24,7 +22,7 @@ Actions (DL):
 * Search API (without multilingual search)
 * ...
 
-Specification Metadata Admin GUI HSR:
+### Specification Metadata Admin GUI HSR:
 * Export and Import CSV
 * Display and Search sowie C(R)UD (Django Backend)
 * Reload Language Files(?)
