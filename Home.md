@@ -24,3 +24,8 @@ Actions (DL):
 * Search API (without multilingual search)
 * ...
 
+Specification Metadata Admin GUI HSR:
+* Export and Import CSV
+* Display and Search sowie C(R)UD (Django Backend)
+* Reload Language Files(?)
+* tbd.
