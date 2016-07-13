@@ -20,7 +20,7 @@
 * Evaluate metadata protocoll << NOW
 * Instruct and wait for metadata records (from PM)
 * Search API (without multilingual search)
-* Metadata Admin GUI HSR
+* Specify Metadata Admin GUI HSR
 * tbd.
 
 ### Specification Metadata Admin GUI HSR:
