@@ -18,9 +18,10 @@
 * OAI-PMH XML template
 * OAI-PMH Client with Harvesting Script 
 * Evaluate metadata protocoll << NOW
-* Request metadata records (from PM)
+* Instruct and wait for metadata records (from PM)
 * Search API (without multilingual search)
-* ...
+* Metadata Admin GUI HSR
+* tbd.
 
 ### Specification Metadata Admin GUI HSR:
 * Export and Import CSV
