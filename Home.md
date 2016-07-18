@@ -16,6 +16,7 @@
 * XML harvesting
 * Search API (without multilingual search)
 * Instruct metadata admin to PM
+* HSR Search Frontend 
 
 ### Specification Metadata Admin GUI HSR:
 * Export and Import CSV
