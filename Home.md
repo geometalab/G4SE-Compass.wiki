@@ -12,19 +12,14 @@
 * Metadata Admin GUI HSR
 
 ### Actions (DL):
-* Django / Docker...
-* Schema 
-* DB and Server
-* OAI-PMH XML template
-* OAI-PMH Client with Harvesting Script 
-* Evaluate metadata protocoll << NOW
-* Instruct and wait for metadata records (from PM)
+* Metadata Admin GUI HSR, List and Record View
+* XML harvesting
 * Search API (without multilingual search)
-* Specify Metadata Admin GUI HSR
-* tbd.
+* Instruct metadata admin to PM
 
 ### Specification Metadata Admin GUI HSR:
 * Export and Import CSV
 * Display and Search sowie C(R)UD (Django Backend)
 * Reload Language Files(?)
-* tbd.
+* (OAI-PMH XML template, OAI-PMH Client with Harvesting Script) 
+
