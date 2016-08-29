@@ -16,7 +16,7 @@ Tags-Synonym-Tabelle fr:
     ...
 Metadata-Tabelle (nach update mit Tags-Tabelle):
 
-    GUID, lang, title, abstract (tsv_de=title+abstract+tags_de, tsv_en=...)
+    GUID, lang, title, abstract, tv_de(=title+abstract+tags_de), tsv_en (=...)
     GUI01, de, Wald..., xxxxxxxx, 
     GUI02, en, Forest., xxxxxxxx, 
 
