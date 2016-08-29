@@ -1,16 +1,20 @@
 Syntax: AND "&", OR "", NOT "!" (Zukunft: term proximity)
 
-Tags-Tabelle:
+Tags-Tabelle (de,en,fr):
 
     tag_de, tag_en, tag_fr
     Wald, forest
     ...
 
-Tags-Synonym-Tabelle:
+Tags-Synonym-Tabelle de:
 
     Forstgebiet=>Wald, ...
     ...
 
+Tags-Synonym-Tabelle fr:
+
+    forêt=>xxx, ...
+    ...
 Metadata-Tabelle (nach update mit Tags-Tabelle):
 
     GUID, lang, title, abstract (tsv_de=title+abstract+tags_de, tsv_en=...)
