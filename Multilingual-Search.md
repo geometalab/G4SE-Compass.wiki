@@ -1,6 +1,6 @@
 Syntax: AND "&", OR "", NOT "!" (Zukunft: term proximity)
 
-Tags-Tabelle (id, tag_de, tag_en, tag_fr):
+Tags-Wort-Tabelle (id, tag_de, tag_en, tag_fr):
 
     12,Wald,forest,forêt
     ...
