@@ -3,7 +3,7 @@ Syntax: AND "&", OR "", NOT "!" (Zukunft: term proximity)
 Tags-Tabelle (de,en,fr):
 
     tag_de, tag_en, tag_fr
-    Wald, forest
+    Wald, forest, forêt
     ...
 
 Tags-Synonym-Tabelle de:
