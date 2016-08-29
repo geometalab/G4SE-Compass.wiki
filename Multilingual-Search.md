@@ -18,6 +18,9 @@ GUI01, de, Wald..., xxxxxxxx,
 GUI02, en, Forest., xxxxxxxx, 
 
 Such-Beispiele:
-/api/search/?query=forstgebiet+Kt.ZH&language=de
-/api/search/?query=&language=de&tags=wald
-/api/search/?query=forstgebiet+Kt.ZH&language=de&tags=wald (query und tags sind AND verknüpft)
+>   /api/search/?query=forstgebiet+Kt.ZH&language=de
+
+>   /api/search/?query=&language=de&tags=wald
+
+>   /api/search/?query=forstgebiet+Kt.ZH&language=de&tags=wald (query und tags sind AND verknüpft)
+.
