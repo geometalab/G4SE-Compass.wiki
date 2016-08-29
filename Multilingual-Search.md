@@ -12,8 +12,9 @@ Tags-Synonym-Tabelle de:
 
 Tags-Synonym-Tabelle en:
 
-    12,forest,xxx, ...
+    12,forest,woods,...
     ...
+
 Metadata-Tabelle (nach update mit Tags-Tabelle):
 
     GUID, lang, title, abstract, tsv_de(=title+abstract+tags_de+tags_de_synonyms), tsv_en (=...)
