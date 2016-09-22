@@ -6,7 +6,5 @@
 `digital & orthophoto`
 * & !: searches for meta data records not matching the word with the exclamation mark in front of it
 `digital & !orthophote`
-
-## None combinable modes
 * "": Searches metadata records containing the exact string.
 `"Pfäffikon ZH"`
