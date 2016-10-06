@@ -6,6 +6,6 @@ corresponds to an AND. Searches for occurrences of all words in the search query
 * OR: searches for meta data records matching both search words
 `digital OR orthophoto`
 * NOT: excludes this term from the search results. NOTE: It cannot stand alone!
-`digital AND NOT orthophote`
+`digital AND NOT orthophoto`
 * "": Searches metadata records containing the exact string.
 `"Pfäffikon ZH"`
