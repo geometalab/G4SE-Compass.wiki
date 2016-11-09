@@ -1,7 +1,4 @@
 [url](http://search-geodata4edu.hsr.ch/api/metadata/search/?query=orthophoto+digital&language=de)
-### People
-* DL: until 22. July, then 22. August until 2. September (2 weeks).
-* GeoVITE: beginning 15. August...
 
 ### SW Components:
 * Database (Server)
