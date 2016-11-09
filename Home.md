@@ -1,4 +1,4 @@
-Search Engine Prototype: [url](http://search-geodata4edu.hsr.ch/api/metadata/search/?query=orthophoto+digital&language=de)
+Search Engine Prototype: [url](http://search-geodata4edu.hsr.ch)
 
 ### SW Components:
 * Database (Server)
