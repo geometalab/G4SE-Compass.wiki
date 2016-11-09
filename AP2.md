@@ -13,7 +13,7 @@ SearchEngine (AP2):
 
 Folgeprojekt SearchEngine?:
 * Auto-complete/"Suggest search terms while typing" (supported by ElasticSearch)
-* Instant-search/"" (supported by ElasticSearch)
+* Instant-search/"Show results while typing" (supported by ElasticSearch)
 * Auto-Suggest/"Did you mean?"  (feasible by ElasticSearch)
 * Location Based Search (Jona finds Rapperswil finds St.Gallen finds Switzerland...)
 
