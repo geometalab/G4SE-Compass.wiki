@@ -11,19 +11,3 @@
 * Metadata Harvesting (API)
 * Search GUI HSR
 * Metadata Admin GUI HSR
-
-### Actions (DL):
-* Search API (without multilingual search)
-* HSR Search Frontend 
-
-### Done (DL):
-* Metadata Admin GUI HSR, List and Record View
-* XML harvesting
-* Instruct metadata admin to PM
-
-### Specification Metadata Admin GUI HSR:
-* Export and Import CSV
-* Display and Search sowie C(R)UD (Django Backend)
-* Reload Language Files(?)
-* (OAI-PMH XML template, OAI-PMH Client with Harvesting Script) 
-
