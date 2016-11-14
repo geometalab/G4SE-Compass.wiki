@@ -7,6 +7,6 @@ corresponds to an AND. Searches for occurrences of all words in the search query
 `digital OR orthophoto`
 * NOT: excludes this term from the search results. NOTE: It cannot stand alone!
 `digital AND NOT orthophoto`
-* "": Searches metadata records containing the exact string.
+* "": When you put a word or phrase in quotes, the results will only include pages with the same words in the same order as the ones inside the quotes. Only use this if you're looking for an exact word or phrase, otherwise you'll exclude many helpful results by mistake.
 `"Pfäffikon ZH"`
 * `*`: arbitrary characters following/leading, ie. `tr*` will search for `tree`, `track`, etc.
