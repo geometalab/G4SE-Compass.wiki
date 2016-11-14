@@ -4,5 +4,5 @@
 * Geodata4SwissEDU-Portal: 
 * Geodatensuche Geodata4SwissEDU: (Abk. "G4SE-Kompass") ...
 * Metadaten-Administrator: 
-* Vokabular: ... (ehem. Wortliste)
+* Vokabular: Related Terms & Übersetzungen (ehem. Wortliste)
 * ...
