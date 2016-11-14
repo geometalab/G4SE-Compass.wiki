@@ -14,6 +14,7 @@ SearchEngine (AP2):
 
 Folgeprojekt SearchEngine(?):
 
+1. Generate and index transkripted german umlauts ("ä"->"ae", "ö"->"oe")
 1. Auto-complete/"Suggest search terms while typing" (supported by ElasticSearch)
 1. Instant-search/"Show results while typing" (supported by ElasticSearch)
 1. Auto-Suggest/"Did you mean?"  (feasible by ElasticSearch)
