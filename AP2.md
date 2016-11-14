@@ -38,4 +38,8 @@ Metadata (AP2):
 1. Enhancement: Consistent use of Datenherr/owner (e.g. Swisstopo or Bundesamt...?)
 1. Enhancement: Extend vocabulary with Kartografie, Kartographie, Photo, Foto)
 
-GUI: ...?
+GUI:
+ 
+1. If resultset is 0, give good response: "Nothing found. Search with "*", change your search or browse through the dataset"
+1. Sitemap for Google Search.
+1. ...?
