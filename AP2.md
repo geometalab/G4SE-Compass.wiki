@@ -3,14 +3,14 @@ SearchEngine (AP2):
 1. Bug: OR search
 1. Bug: translation config. issue (roads <-> Strassen)
 1. Bug: escape links 
-1. Enhancement: Search syntax and usage (enhancement)
-1. Enhancement: Ranking?
+1. Enhancement: Better documentation of search syntax and usage
+1. Enhancement: Better ranking (Remark: What are the test queries?)
 1. Enhancement: Better user guidance through API response (error message)
-1. Enhancement: Replace Service Type GeoVITE by?
+1. Enhancement: Replace Service Type "GeoVITE" by a better type (Remark: better type name?)
 1. Enhancement: Resultset contains latest only (where available)
-1. Issue: Performance 
-1. Issue: Details page not loading (cannot reproduce)
+1. Issue: Better performance 
 1. Issue: Eliminate doublettes in word list
+1. Issue: Details page not loading (Remark: Cannot reproduce)
 
 Folgeprojekt SearchEngine(?):
 
