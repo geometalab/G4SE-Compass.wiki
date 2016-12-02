@@ -1,5 +1,4 @@
 # Search syntax for G4SE search API
-## Modes that can be combined any amount of time in one search query
 * `AND`: This is the default behavior, and whitespace
 corresponds to an AND. Searches for occurrences of all words in the search query.
 `digital AND orthophoto` (same as `digital orthophoto`)
